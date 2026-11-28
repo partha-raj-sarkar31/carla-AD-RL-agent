@@ -1,0 +1,48 @@
+# bd_traffic_config.yaml
+# Single source of truth for every traffic setting (E1, E2, A1-A5).
+# Put this file in the ROOT of carla-driving-rl-agent (next to main.py).
+# Class shares / speeds / probabilities are SIMULATION SETTINGS, not measured
+# national statistics. Say so in the paper.
+
+run:
+  town: Town03
+  weights: stage-s5-curriculum      # folder inside weights/ (pretrained, shipped with the repo)
+  steps: 512                        # episode horizon, same as the original evaluation
+  seeds: [101, 102, 103, 104, 105, 106, 107, 108, 109, 110]   # same list for every condition
+  weather: [ClearNoon, CloudyNoon, SoftRainNoon]
+  traffic_seed: 7
+  slow_proxy: micro                 # micro = BMW Isetta (4 wheels, stable) | bicycle = may fall over under autopilot
+  ttc_threshold_s: 1.5
+  freeze_speed_kmh: 1.0
+
+# E1 = original CARLA "Regular" traffic (50 vehicles, 50 pedestrians, 4-wheel cars only,
+# vehicles 30% below the posted limit, Traffic Manager defaults).
+base:
+  vehicles: 50
+  pedestrians: 50
+  mix: {car: 1.0}
+  aggressive: 0.0                   # fraction of cars+motorcycles using the aggressive profile
+  jay: 0.0                          # CARLA pedestrian cross factor (walkers allowed to cross outside crosswalks)
+  speed: {mode: pct, pct: 30}       # pct = percent BELOW the posted speed limit
+  lane_offset_m: 0.0                # only applied if the Traffic Manager exposes a lane-offset call (not in 0.9.9)
+
+conditions:
+  E1: {}
+  E2:                               # full Bangladesh-inspired mix, density matched to E1
+    mix: {car: 0.35, motorcycle: 0.25, slow: 0.25, heavy: 0.15}
+    aggressive: 0.40
+    jay: 0.25
+    speed: {mode: class, car: [25, 8], motorcycle: [25, 8], heavy: [20, 5], slow: [12, 3]}   # [mean, SD] km/h
+    lane_offset_m: 0.6
+  A1:                               # density only
+    vehicles: 100
+    pedestrians: 200
+  A2:                               # composition (+ class speeds) only
+    mix: {car: 0.35, motorcycle: 0.25, slow: 0.25, heavy: 0.15}
+    speed: {mode: class, car: [25, 8], motorcycle: [25, 8], heavy: [20, 5], slow: [12, 3]}
+  A3:                               # aggressive share only
+    aggressive: 0.50
+  A4:                               # risky pedestrians only
+    jay: 0.25
+  A5:                               # speed spread only (same mean as E1)
+    speed: {mode: spread, pct: 30, sd_kmh: 8}
