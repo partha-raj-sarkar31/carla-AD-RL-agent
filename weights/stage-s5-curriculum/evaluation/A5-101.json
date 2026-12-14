@@ -1,0 +1,32 @@
+{
+  "collision_rate": [
+    1.0
+  ],
+  "collision_rate_mean": 1.0,
+  "collision_rate_std": 0.0,
+  "similarity": [
+    0.9942033418528263
+  ],
+  "similarity_mean": 0.9942033418528263,
+  "similarity_std": 0.0,
+  "waypoint_distance": [
+    2.2031902475243834
+  ],
+  "waypoint_distance_mean": 2.2031902475243834,
+  "waypoint_distance_std": 0.0,
+  "speed": [
+    8.969163021000412
+  ],
+  "speed_mean": 8.969163021000412,
+  "speed_std": 0.0,
+  "total_reward": [
+    2451.0408707511538
+  ],
+  "total_reward_mean": 2451.0408707511538,
+  "total_reward_std": 0.0,
+  "timesteps": [
+    442
+  ],
+  "timesteps_mean": 442.0,
+  "timesteps_std": 0.0
+}

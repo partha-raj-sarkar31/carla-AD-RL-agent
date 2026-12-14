@@ -5,7 +5,7 @@ call D:\CarlaPaper\venv\Scripts\activate.bat
 REM The batch lives in the repo root, so cd to its own folder:
 cd /d %~dp0
 REM 2) Episodes per condition (decided from the smoke test, see plan step 2.3)
-set N=5
+set N=3
 REM Priority order: if time runs out, the first conditions are the ones the paper needs most.
 for %%C in (E1 E2 A4 A2 A3 A1 A5) do (
   echo ===== %%C =====

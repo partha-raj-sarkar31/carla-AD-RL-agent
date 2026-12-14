@@ -43,7 +43,8 @@ def make_stage(run, spawn):
                            aug_intensity=0.0, repeat_action=1, traffic='no', log_mode=None)
     st.env_class = BDCARLAEnv          # our traffic spawner
     st.env_args['spawn'] = spawn       # our traffic settings (replaces traffic='no')
-    st.env_args['debug'] = False       # no pygame debug text -> faster
+    st.env_args['debug'] = False
+    st.env_args['timeout'] = 30.0       # no pygame debug text -> faster
     return st
 
 
