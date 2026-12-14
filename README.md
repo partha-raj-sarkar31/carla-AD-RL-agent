@@ -41,16 +41,30 @@ The supplementary experiments investigate autonomous driving performance in a Ba
 
 The evaluation framework includes seven experimental conditions:
 
-`E1`, `E2`, `A1`, `A2`, `A3`, `A4`, and `A5`.:
+`E1`, `E2`, `A1`, `A2`, `A3`, `A4`, and `A5`.
 
-A2:<img width="1600" height="900" alt="WhatsApp Image 2026-11-28 at 2 13 53 PM" src="https://github.com/user-attachments/assets/213e80bb-0e5f-40c3-81ac-7031eadeb2f0" /><img width="1600" height="900" alt="WhatsApp Image 2026-11-28 at 2 07 49 PM" src="https://github.com/user-attachments/assets/fe37f6d3-0742-47ed-b1ed-da9dcbc4bc98" />
-A5:<img width="1600" height="900" alt="WhatsApp Image 2026-11-28 at 2 15 13 PM" src="https://github.com/user-attachments/assets/bbf1fdee-5d26-475d-9bd6-e4d2818ecf18" />
+A2:
+
+<img width="480" height="300" alt="WhatsApp Image 2026-11-28 at 2 13 53 PM" src="https://github.com/user-attachments/assets/213e80bb-0e5f-40c3-81ac-7031eadeb2f0" />
+  <img width="480" height="300" alt="WhatsApp Image 2026-11-28 at 2 07 49 PM" src="https://github.com/user-attachments/assets/fe37f6d3-0742-47ed-b1ed-da9dcbc4bc98" />
+
+A5:
+
+<img width="480" height="300" alt="WhatsApp Image 2026-11-28 at 2 15 13 PM" src="https://github.com/user-attachments/assets/bbf1fdee-5d26-475d-9bd6-e4d2818ecf18"/>
+<img width="480" height="300" alt="WhatsApp Image 2026-11-28 at 4 10 17 PM" src="https://github.com/user-attachments/assets/383c6aae-3537-4447-9ee7-1f850dc168c7" />
 
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-11-28 at 4 10 17 PM" src="https://github.com/user-attachments/assets/383c6aae-3537-4447-9ee7-1f850dc168c7" />
+The experimental results are analyzed using quantitative metrics and visualization tools.:
 
 
-The experimental results are analyzed using quantitative metrics and visualization tools.
+<img width="312" height="176" alt="image" src="https://github.com/user-attachments/assets/5af3f3ec-d71b-4ae6-ae12-6719cce697f2" />
+
+<img width="313" height="172" alt="image" src="https://github.com/user-attachments/assets/5fcdbcad-0858-44f1-bb9a-123e386edef8" />
+
+<img width="313" height="176" alt="image" src="https://github.com/user-attachments/assets/6918e93e-c8f7-4faf-be90-20ae2950ef83" />
+
+
+
 
 
 <img width="1460" height="426" alt="image" src="https://github.com/user-attachments/assets/e0260661-0116-4210-8521-bf73d7b10a4b" />
