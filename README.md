@@ -46,6 +46,9 @@ The evaluation framework includes seven experimental conditions:
 The experimental results are analyzed using quantitative metrics and visualization tools.
 
 
+<img width="1460" height="426" alt="image" src="https://github.com/user-attachments/assets/e0260661-0116-4210-8521-bf73d7b10a4b" />
+
+
 @inproceedings{anzalone2021reinforced,
   title={Reinforced Curriculum Learning For Autonomous Driving In Carla},
   author={Anzalone, Luca and Barra, Silvio and Nappi, Michele},
